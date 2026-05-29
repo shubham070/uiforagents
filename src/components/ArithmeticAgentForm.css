@@ -1,0 +1,66 @@
+.arith-card {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  font-family: system-ui, sans-serif;
+}
+
+.arith-title {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+}
+
+.arith-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.arith-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.arith-label {
+  font-size: 13px;
+  color: #374151;
+}
+
+.arith-input,
+.arith-select,
+.arith-button {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.arith-button {
+  align-self: end;
+  background: #111827;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.arith-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.arith-error {
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.arith-response {
+  display: grid;
+  gap: 16px;
+}

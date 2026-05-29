@@ -1,0 +1,5 @@
+.tabs-root { display: grid; gap: 12px; }
+.tabs-head { display: flex; gap: 8px; }
+.tab-button { padding: 8px 12px; border-radius: 8px; border: 1px solid transparent; background: #f3f4f6; cursor: pointer; font-weight: 600; }
+.tab-button.active { background: #111827; color: #fff; border-color: rgba(255,255,255,0.06); }
+.tabs-panel { display: block; }

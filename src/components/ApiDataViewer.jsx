@@ -1,5 +1,8 @@
+import React from 'react';
 import useApiData from '../hooks/useApiData';
 import './ApiDataViewer.css';
+import { renderWeatherData } from './responseRenderers';
+
 
 export default function ApiDataViewer({ endpoint }) {
   const { data, loading, error } = useApiData(endpoint);
@@ -15,7 +18,7 @@ export default function ApiDataViewer({ endpoint }) {
   return (
     <div className="api-card">
       <h3 className="api-title">API Data</h3>
-      <pre className="api-pre">{JSON.stringify(data, null, 2)}</pre>
+      {renderWeatherData(data)}
     </div>
   );
 }
